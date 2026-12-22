@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Wael Souabni — Full Stack JavaScript &amp; TypeScript Developer</title>
+  <desc id="desc">Portfolio professionnel de Wael Souabni, développeur Full Stack basé à Djerba, Tunisie. Next.js, React, NestJS et TypeScript.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0d12"/><stop offset="1" stop-color="#171b2a"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#818cf8"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#5eead4" stop-opacity=".2"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="65" r="360" fill="url(#glow)"/>
+  <rect x="48" y="42" width="1104" height="546" rx="30" fill="none" stroke="#2b3444" stroke-width="2"/>
+  <rect x="100" y="105" width="224" height="44" rx="22" fill="#142d30" stroke="#5eead4" stroke-opacity=".7"/>
+  <text x="124" y="134" fill="#5eead4" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="2">PORTFOLIO · 2026</text>
+  <text x="100" y="250" fill="#f1f5f9" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="750">Wael Souabni</text>
+  <text x="104" y="322" fill="#c3cbd8" font-family="Inter,Arial,sans-serif" font-size="31">Full Stack JavaScript &amp; TypeScript Developer</text>
+  <text x="104" y="392" fill="#5eead4" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="600">Next.js  ·  React  ·  NestJS  ·  TypeScript</text>
+  <path d="M104 442H755" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+  <text x="104" y="493" fill="#aeb8c8" font-family="Inter,Arial,sans-serif" font-size="22">Djerba, Tunisia  ·  International opportunities</text>
+  <g fill="#171d2a" stroke="#818cf8" stroke-opacity=".65" stroke-width="2">
+    <rect x="920" y="220" width="150" height="58" rx="15"/><rect x="920" y="300" width="150" height="58" rx="15"/><rect x="920" y="380" width="150" height="58" rx="15"/>
+  </g>
+  <g fill="#a5b4fc" font-family="ui-monospace,monospace" font-size="27" font-weight="700" text-anchor="middle">
+    <text x="995" y="258">&lt; JS &gt;</text><text x="995" y="338">{ TS }</text><text x="995" y="418">API</text>
+  </g>
+</svg>
