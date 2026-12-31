@@ -92,6 +92,24 @@ document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: light)
  .project-group .project{padding:22px}
  .project-group-title{font-size:1.15rem}
 }
+</style><style>
+/* CV download disclosure: keep the existing button and theme tokens. */
+.cv-download{position:relative;max-width:100%;min-width:0}
+.cv-download>summary{list-style:none;display:inline-flex;align-items:center;max-width:100%;font-family:inherit;line-height:inherit}
+.cv-download>summary::-webkit-details-marker{display:none}
+.cv-download>summary::marker{content:""}
+.cv-download>summary .cv-chevron{width:16px;height:16px;flex:none;transition:transform .2s}
+.cv-download[open]>summary{border-color:var(--accent);color:var(--accent)}
+.cv-download[open]>summary .cv-chevron{transform:rotate(180deg)}
+.cv-download:not([open])>.cv-options{display:none}
+.cv-options{position:absolute;inset-inline-start:0;inset-block-start:calc(100% + 8px);z-index:10;width:100%;min-width:160px;padding:5px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface);box-shadow:var(--shadow)}
+.cv-options a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;min-height:44px;border-radius:calc(var(--radius-sm) - 3px);font-size:.9rem;font-weight:600;line-height:1.4;color:var(--text);text-decoration:none}
+.cv-options a:hover,.cv-options a:focus-visible{background:var(--accent-soft);color:var(--accent)}
+.cv-options svg{width:17px;height:17px;flex:none;color:var(--text-muted)}
+.cv-download summary:focus-visible,.cv-options a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:960px){.cv-options{inset-block-start:auto;inset-block-end:calc(100% + 8px)}}
+@media(max-width:480px){.cv-download{flex-basis:100%}.cv-download>summary{width:100%;justify-content:space-between}.cv-options{min-width:0}}
+@media(prefers-reduced-motion:reduce){.cv-download>summary .cv-chevron{transition:none}}
 </style></head>
 
 <body>
@@ -140,9 +158,7 @@ document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: light)
           <p class="hero-role">// TypeScript · React · Next.js · Node.js · NestJS</p>
           <p class="hero-tagline"><strong>4+ years of experience</strong> developing web applications and SaaS platforms, from user interfaces to APIs and data.</p>
           <p class="hero-location">Based in Tunisia · Open to international opportunities, remote work and relocation.</p><div class="hero-cta"><a href="#projets" class="btn btn-primary">Explore my projects<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
-            </a><a href="/documents/CV_SouabniWael_EN.pdf" class="btn btn-ghost" download>English CV<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"></path></svg>
-            </a><a href="/documents/CV_SouabniWael.pdf" class="btn btn-ghost" download>French CV<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12l7 7 7-7"></path></svg>
-            </a><a href="#contact" class="btn btn-ghost">Contact me</a></div>
+            </a><details class="cv-download"><summary class="btn btn-ghost">Download my CV<svg class="cv-chevron" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></summary><div class="cv-options"><a href="/documents/CV_SouabniWael_EN.pdf" download><span>English</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a><a href="/documents/CV_SouabniWael.pdf" download><span>French</span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m-5-5 5 5 5-5M5 20h14"/></svg></a></div></details><a href="#contact" class="btn btn-ghost">Contact me</a></div>
         </div>
 
         <div class="hero-photo reveal">
@@ -1273,5 +1289,26 @@ document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: light)
       // État initial : seul le formulaire est visible.
       showContactState('form');
     })();  </script>
-  </body>
+  <script>
+(() => {
+  const disclosure = document.querySelector('.cv-download');
+  if (!disclosure) return;
+  const trigger = disclosure.querySelector('summary');
+  document.addEventListener('click', event => {
+    if (disclosure.open && !disclosure.contains(event.target)) disclosure.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && disclosure.open) {
+      disclosure.open = false;
+      trigger.focus();
+    }
+  });
+  disclosure.querySelectorAll('a[download]').forEach(link => {
+    link.addEventListener('click', () => {
+      disclosure.open = false;
+      trigger.focus({preventScroll:true});
+    });
+  });
+})();
+</script></body>
 </html>
