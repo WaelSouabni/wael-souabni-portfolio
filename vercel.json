@@ -1,13 +1,23 @@
 {
   "redirects": [
     {
+      "source": "/projets/carene-digital",
+      "destination": "/projets/plateforme-assurance/",
+      "permanent": true
+    },
+    {
       "source": "/projets/carene-digital/:path*",
-      "destination": "/projets/plateforme-assurance/:path*",
+      "destination": "/projets/plateforme-assurance/",
+      "permanent": true
+    },
+    {
+      "source": "/projets/intranet-altmed",
+      "destination": "/projets/intranet-entreprise/",
       "permanent": true
     },
     {
       "source": "/projets/intranet-altmed/:path*",
-      "destination": "/projets/intranet-entreprise/:path*",
+      "destination": "/projets/intranet-entreprise/",
       "permanent": true
     },
     {
