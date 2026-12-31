@@ -110,6 +110,26 @@ document.documentElement.dataset.theme=matchMedia('(prefers-color-scheme: light)
 @media(max-width:960px){.cv-options{inset-block-start:auto;inset-block-end:calc(100% + 8px)}}
 @media(max-width:480px){.cv-download{flex-basis:100%}.cv-download>summary{width:100%;justify-content:space-between}.cv-options{min-width:0}}
 @media(prefers-reduced-motion:reduce){.cv-download>summary .cv-chevron{transition:none}}
+</style><style>
+/* Keep the navigation and statistics inside very narrow mobile viewports. */
+@media(max-width:960px){
+  .about-grid{grid-template-columns:minmax(0,1fr)}
+  .about-grid>*{min-width:0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat{min-width:0}
+  .stat .num,.stat .label{overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+  .nav-inner{width:calc(100% - 16px);gap:4px}
+  .logo{font-size:.82rem}
+  .nav-actions{gap:3px}
+  .nav-actions .icon-btn{width:34px;height:36px;flex:0 0 34px}
+  .language-option{min-width:26px;padding-inline:2px}
+  .language-option.auto{min-width:24px;padding-inline:2px}
+  .stats{gap:12px}
+  .stat{padding:16px}
+  .stat .num{font-size:clamp(1.6rem,8vw,2rem)}
+}
 </style></head>
 
 <body>
