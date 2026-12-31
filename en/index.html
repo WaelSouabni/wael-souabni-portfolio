@@ -826,7 +826,7 @@
       .mem-inner { transition: none; }
     }
   </style>
-<meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ar_TN"><link rel="alternate" hreflang="fr" href="https://wael-souabni-portfolio.vercel.app/">
+<meta property="og:locale:alternate" content="fr_FR"><meta property="og:locale:alternate" content="ar_TN"><link rel="alternate" hreflang="fr" href="https://wael-souabni-portfolio.vercel.app/fr/">
 <link rel="alternate" hreflang="en" href="https://wael-souabni-portfolio.vercel.app/en/">
 <link rel="alternate" hreflang="ar" href="https://wael-souabni-portfolio.vercel.app/ar/">
 <link rel="alternate" hreflang="x-default" href="https://wael-souabni-portfolio.vercel.app/"><style>.language-switch{display:inline-flex;align-items:center;position:relative}
@@ -857,7 +857,11 @@ html[dir="rtl"] .contact-form{text-align:right}
 .hero-cta{gap:10px}.hero-cta .btn{white-space:normal}.project-preview{width:100%;display:block;aspect-ratio:1200/630;object-fit:cover;border:1px solid var(--border);border-radius:12px;margin:4px 0 16px;background:var(--bg-soft)}
 .project .project-result{font-size:.92rem}.project .project-links{display:flex;flex-wrap:wrap;gap:10px 16px;margin-top:12px}.project .project-links .case-study-link{margin:0}.project .chips{margin-top:auto}.language-option{text-decoration:none;display:inline-flex}.language-option.auto{min-width:auto;font-size:.68rem}.language-option[aria-current=page]{background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#0b0d12}.language-segmented{flex-shrink:0}
 @media(max-width:480px){.hero-location{font-size:.85rem}.hero-cta{gap:8px}.hero-cta .btn{padding:11px 14px}.language-option.auto{font-size:.62rem;min-width:26px;padding:0 3px}.language-segmented{padding:2px}.nav-actions{gap:5px}}
-</style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript></head>
+</style><noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript><style>
+.hero h1{font-size:clamp(2.45rem,5.1vw,4.35rem);line-height:1.08}
+.hero h1 .hero-job{display:block;font-size:clamp(1.7rem,3.15vw,2.8rem);line-height:1.2;letter-spacing:-.03em;margin-top:10px}
+@media(max-width:480px){.hero h1{font-size:2.6rem}.hero h1 .hero-job{font-size:1.65rem}.hero-cta .btn{min-height:44px}}
+</style></head>
 
 <body>
 
@@ -868,7 +872,7 @@ html[dir="rtl"] .contact-form{text-align:right}
   <!-- ===================== NAVIGATION ===================== -->
   <header class="nav" id="nav">
     <div class="container nav-inner">
-      <a href="#accueil" class="logo" aria-label="Retour à l'accueil">&lt;wael<span>.dev</span>/&gt;</a>
+      <a href="#accueil" class="logo" aria-label="Back to home">&lt;wael<span>.dev</span>/&gt;</a>
 
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
         <a href="#apropos">About</a>
@@ -880,7 +884,7 @@ html[dir="rtl"] .contact-form{text-align:right}
       </nav>
 
       <div class="nav-actions">
-        <div class="language-segmented" role="group" aria-label="Choose language"><a class="language-option" data-language="fr" href="/" hreflang="fr" lang="fr" aria-label="Français">FR</a><a class="language-option" data-language="en" href="/en/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a class="language-option" data-language="ar" href="/ar/" hreflang="ar" lang="ar" aria-label="العربية">AR</a><a class="language-option auto" data-language="auto" href="/" aria-label="Follow browser language" title="Follow browser language">Auto</a></div><!-- Bouton thème clair / sombre -->
+        <div class="language-segmented" role="group" aria-label="Choose language"><a class="language-option" data-language="fr" href="/fr/" hreflang="fr" lang="fr" aria-label="Français">FR</a><a class="language-option" data-language="en" href="/en/" hreflang="en" lang="en" aria-label="English" aria-current="page">EN</a><a class="language-option" data-language="ar" href="/ar/" hreflang="ar" lang="ar" aria-label="العربية">AR</a><a class="language-option auto" data-language="auto" href="/" aria-label="Follow browser language" title="Follow browser language">Auto</a></div><!-- Bouton thème clair / sombre -->
         <button class="icon-btn" id="themeToggle" aria-label="Change theme">
           <svg id="iconSun" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
           <svg id="iconMoon" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="display:none"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
@@ -901,7 +905,7 @@ html[dir="rtl"] .contact-form{text-align:right}
       <div class="container hero-grid">
         <div class="reveal">
           <span class="badge"><span class="dot"></span> Open to new opportunities</span>
-          <h1>Wael <span class="gradient-text">Souabni</span> — Full Stack JavaScript &amp; TypeScript Developer</h1>
+          <h1>Wael <span class="gradient-text">Souabni</span> <span class="hero-job">Full Stack JavaScript &amp; TypeScript Developer</span></h1>
           <p class="hero-role">// TypeScript · React · Next.js · Node.js · NestJS</p>
           <p class="hero-tagline"><strong>4+ years of experience</strong> developing web applications and SaaS platforms, from user interfaces to APIs and data.</p>
           <p class="hero-location">Based in Tunisia · Open to international opportunities, remote work and relocation.</p><div class="hero-cta"><a href="#projets" class="btn btn-primary">Explore my projects<svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
@@ -1101,7 +1105,7 @@ html[dir="rtl"] .contact-form{text-align:right}
           <p class="section-lead">Six mini-games built with vanilla JavaScript, no framework, showcasing my frontend approach, interactions and browser-side logic.</p>
         </div>
 
-        <div class="game-tabs" role="tablist" aria-label="Choisir un jeu">
+        <div class="game-tabs" role="tablist" aria-label="Choose a game">
           <button class="game-tab" role="tab" id="tab-snake" aria-controls="panel-snake" aria-selected="true">🐍 Snake</button>
           <button class="game-tab" role="tab" id="tab-memory" aria-controls="panel-memory" aria-selected="false">🧠 Tech Memory</button>
         <!-- ---------- Jeux supplémentaires ---------- -->
@@ -1116,7 +1120,7 @@ html[dir="rtl"] .contact-form{text-align:right}
           <div class="game-card">
             <div>
               <div class="snake-wrap">
-                <canvas id="snakeCanvas" width="480" height="480" aria-label="Plateau du jeu Snake"></canvas>
+                <canvas id="snakeCanvas" width="480" height="480" aria-label="Snake game board"></canvas>
                 <div class="eat-toast" id="eatToast">+1</div>
                 <div class="game-overlay" id="snakeOverlay">
                   <h4 id="snakeTitle">Snake.js</h4>
@@ -1125,11 +1129,11 @@ html[dir="rtl"] .contact-form{text-align:right}
                 </div>
               </div>
               <!-- Croix directionnelle pour mobile -->
-              <div class="dpad" aria-label="Contrôles">
-                <button class="up" data-dir="up" aria-label="Haut">▲</button>
-                <button class="left" data-dir="left" aria-label="Gauche">◀</button>
-                <button class="down" data-dir="down" aria-label="Bas">▼</button>
-                <button class="right" data-dir="right" aria-label="Droite">▶</button>
+              <div class="dpad" aria-label="Controls">
+                <button class="up" data-dir="up" aria-label="Up">▲</button>
+                <button class="left" data-dir="left" aria-label="Left">◀</button>
+                <button class="down" data-dir="down" aria-label="Down">▼</button>
+                <button class="right" data-dir="right" aria-label="Right">▶</button>
               </div>
             </div>
             <aside class="game-side">
