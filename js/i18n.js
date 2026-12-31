@@ -15,7 +15,6 @@
       title: 'Wael Souabni | Full Stack TypeScript & Next.js Developer in Tunisia',
       description: 'Wael Souabni, Tunisia-based Full Stack developer specializing in TypeScript, Next.js, React and NestJS. Explore my web projects, experience and skills.',
       '.nav-links a': ['About','Skills','Projects','Experience','Playground','Contact'],
-      '.hero .badge': 'Open to new opportunities',
       '.hero h1': 'Wael <span class="gradient-text">Souabni</span> — Full Stack TypeScript Developer',
       '.hero-role': '// TypeScript · Next.js · React · NestJS · Tunisia',
       '.hero-tagline': 'I build <strong>modern, robust, multi-brand web platforms</strong>, from APIs to user interfaces, using Next.js, NestJS and MongoDB.',
@@ -90,7 +89,7 @@
       '#memRestart': 'New game',
       '#contact .section-tag': '06. Contact',
       '#contact .section-title': 'Let’s work together.',
-      '#contact .section-lead': 'Have a project, an opportunity or a question? Send me a message — I’ll get back to you quickly.',
+      '#contact .section-lead': 'Have a project or a question? Send me a message — I’ll get back to you quickly.',
       '#contactDialogTitle': 'Send a message',
       '.contact-dialog-header p': 'Your message will be delivered directly to my inbox.',
       '.contact-field label': ['Name','Email','Subject','Message'],
@@ -109,7 +108,6 @@
       title: 'وائل الصوابني | مطوّر Full Stack باستخدام TypeScript وNext.js في تونس',
       description: 'وائل الصوابني، مطوّر Full Stack في تونس متخصص في TypeScript وNext.js وReact وNestJS. اكتشف مشاريعي وخبرتي ومهاراتي.',
       '.nav-links a': ['نبذة عني','المهارات','المشاريع','المسار المهني','ألعاب وتجارب','اتصل بي'],
-      '.hero .badge': 'متاح لفرص مهنية جديدة',
       '.hero h1': 'وائل <span class="gradient-text">الصوابني</span> — مطوّر Full Stack باستخدام TypeScript',
       '.hero-role': '// TypeScript · Next.js · React · NestJS · تونس',
       '.hero-tagline': 'أطوّر <strong>منصات ويب حديثة وقوية ومتعددة العلامات التجارية</strong>، من واجهات API إلى واجهات المستخدم، باستخدام Next.js وNestJS وMongoDB.',
@@ -176,7 +174,7 @@
       '#memRestart': 'لعبة جديدة',
       '#contact .section-tag': '06. اتصل بي',
       '#contact .section-title': 'لنعمل معًا.',
-      '#contact .section-lead': 'هل لديك مشروع أو فرصة أو سؤال؟ أرسل لي رسالة وسأجيبك سريعًا.',
+      '#contact .section-lead': 'هل لديك مشروع أو سؤال؟ أرسل لي رسالة وسأجيبك سريعًا.',
       '#contactDialogTitle': 'إرسال رسالة',
       '.contact-dialog-header p': 'ستصل رسالتك مباشرة إلى بريدي الإلكتروني.',
       '.contact-field label': ['الاسم','البريد الإلكتروني','الموضوع','الرسالة'],
@@ -214,9 +212,6 @@
       } else if (selector === '.hero-cta a') {
         const node = Array.from(el.childNodes).find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
         if (node) node.textContent = '\n              ' + v + '\n              ';
-      } else if (selector === '.hero .badge') {
-        const node = Array.from(el.childNodes).find(n => n.nodeType === Node.TEXT_NODE && n.textContent.trim());
-        if (node) node.textContent = ' ' + v;
       } else {
         el.innerHTML = v;
       }

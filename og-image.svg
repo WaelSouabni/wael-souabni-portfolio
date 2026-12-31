@@ -15,7 +15,7 @@
   <text x="104" y="322" fill="#c3cbd8" font-family="Inter,Arial,sans-serif" font-size="31">Full Stack JavaScript &amp; TypeScript Developer</text>
   <text x="104" y="392" fill="#5eead4" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="600">Next.js  ·  React  ·  NestJS  ·  TypeScript</text>
   <path d="M104 442H755" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
-  <text x="104" y="493" fill="#aeb8c8" font-family="Inter,Arial,sans-serif" font-size="22">Djerba, Tunisia  ·  International opportunities</text>
+  <text x="104" y="493" fill="#aeb8c8" font-family="Inter,Arial,sans-serif" font-size="22">Djerba, Tunisia  ·  Professional portfolio</text>
   <g fill="#171d2a" stroke="#818cf8" stroke-opacity=".65" stroke-width="2">
     <rect x="920" y="220" width="150" height="58" rx="15"/><rect x="920" y="300" width="150" height="58" rx="15"/><rect x="920" y="380" width="150" height="58" rx="15"/>
   </g>
