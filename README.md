@@ -31,3 +31,13 @@ IndexNow notifie les moteurs participants qu'une URL a changé ; cela ne garanti
 2. Mettre à jour `sitemap.xml` si une URL publique est ajoutée, supprimée ou déplacée.
 3. Pousser les modifications sur `master`.
 4. Vérifier le déploiement Vercel et l'exécution du workflow IndexNow dans l'onglet **Actions** du dépôt.
+
+## Langues et pages du portfolio
+
+- `/` : version française et point d'entrée qui sélectionne la langue du navigateur lors de la première visite (anglais en secours pour les langues non prises en charge).
+- `/en/` : version anglaise statique, et `/ar/` : version arabe statique avec mise en page RTL.
+- Les trois langues disposent d'une URL canonique propre, de balises hreflang et de pages d'études de cas indexables.
+- Le choix manuel FR/EN/AR sélectionne une URL et reste mémorisé dans le navigateur. Le lien Auto réinitialise ce choix.
+- Les deux CV FR/EN sont disponibles dans chaque langue. Aucun CV ancien n'est distribué.
+- Les projets professionnels sont présentés sous des intitulés génériques sans noms de clients ni données confidentielles; les anciennes URL d'études de cas redirigent vers les pages renommées.
+- Les pages principales sont des fichiers statiques: modifier les trois fichiers (`index.html`, `en/index.html`, `ar/index.html`) en parallèle pour une évolution de structure. Les études de cas correspondantes se trouvent sous `projets/`, `en/projets/` et `ar/projets/`.

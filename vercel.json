@@ -1,0 +1,19 @@
+{
+  "redirects": [
+    {
+      "source": "/projets/carene-digital/:path*",
+      "destination": "/projets/plateforme-assurance/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/projets/intranet-altmed/:path*",
+      "destination": "/projets/intranet-entreprise/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/documents/CV_SouabniWaelOld.pdf",
+      "destination": "/documents/CV_SouabniWael.pdf",
+      "permanent": true
+    }
+  ]
+}
